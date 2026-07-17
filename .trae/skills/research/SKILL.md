@@ -1,7 +1,7 @@
 ---
 name: research
 description: Information gathering. Reddit method, competitor analysis, trend tools, niche validation.
-version: 2.0.0
+version: 2.0.4
 ---
 
 ::GENE{research-reddit|conf:confirmed|scope:global}

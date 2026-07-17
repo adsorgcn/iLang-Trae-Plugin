@@ -1,7 +1,7 @@
 ---
 name: multilang
 description: 7-language expansion. hreflang, multilang sitemap, URL structure.
-version: 2.0.0
+version: 2.0.4
 ---
 
 ::GENE{multilang|conf:confirmed|scope:global}

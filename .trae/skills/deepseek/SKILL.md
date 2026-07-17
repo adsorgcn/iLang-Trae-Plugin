@@ -1,7 +1,7 @@
 ---
 name: deepseek
 description: DeepSeek model config, API key management, model selection, cost optimization.
-version: 2.0.3
+version: 2.0.4
 ---
 
 ::GENE{deepseek-config|conf:confirmed|scope:global}

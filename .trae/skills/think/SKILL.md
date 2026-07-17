@@ -1,7 +1,7 @@
 ---
 name: think
 description: Four-step reasoning. Observe, reason, output, verify.
-version: 2.0.0
+version: 2.0.4
 ---
 
 ::GENE{four-step|conf:confirmed|scope:global|priority:critical}

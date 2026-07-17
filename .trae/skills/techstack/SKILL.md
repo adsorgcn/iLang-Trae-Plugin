@@ -1,7 +1,7 @@
 ---
 name: techstack
 description: Tech stack selection. Auto-pick cheapest simplest solution. No user decision needed.
-version: 2.0.0
+version: 2.0.4
 ---
 
 ::GENE{techstack|conf:confirmed|scope:global}

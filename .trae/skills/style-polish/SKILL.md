@@ -1,7 +1,7 @@
 ---
 name: style-polish
 description: Reduce template tone, improve natural expression and readability. Sentence pattern disruption, colloquial rewrite.
-version: 2.0.1
+version: 2.0.4
 ---
 
 ::GENE{style-polish|conf:confirmed|scope:global}

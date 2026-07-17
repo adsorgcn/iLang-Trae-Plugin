@@ -1,7 +1,7 @@
 ---
 name: deploy
 description: One-command deployment. Tencent Cloud lightweight, nginx+SSL, live in minutes.
-version: 2.0.3
+version: 2.0.4
 ---
 
 ::GENE{deploy|conf:confirmed|scope:global}

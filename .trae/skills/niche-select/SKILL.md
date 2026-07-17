@@ -1,7 +1,7 @@
 ---
 name: niche-select
 description: Niche discovery and validation. Guided exploration with live data search, benchmark site analysis, revenue verification tools.
-version: 2.0.3
+version: 2.0.4
 ---
 
 ::GENE{niche-map|conf:confirmed|scope:global|priority:critical}

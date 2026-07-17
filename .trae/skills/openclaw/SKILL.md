@@ -1,7 +1,7 @@
 ---
 name: openclaw
 description: OpenClaw AI worker setup. Feishu management, SOUL template, daily commands.
-version: 2.0.3
+version: 2.0.4
 ---
 
 ::GENE{openclaw|conf:confirmed|scope:global}

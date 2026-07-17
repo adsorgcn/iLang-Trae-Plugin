@@ -1,7 +1,7 @@
 ---
 name: teaching
 description: Teaching mode. Zero-base assumption, step-by-step, cognitive upgrade, question skill training.
-version: 2.0.0
+version: 2.0.4
 ---
 
 ::GENE{teaching-method|conf:confirmed|scope:global|priority:critical}

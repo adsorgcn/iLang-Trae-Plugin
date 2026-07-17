@@ -1,7 +1,7 @@
 ---
 name: seo
 description: Full SEO pipeline. Meta, JSON-LD, sitemap, pSEO, llms.txt, title optimization, GSC.
-version: 2.0.0
+version: 2.0.4
 ---
 
 ::GENE{seo-meta|conf:confirmed|scope:global}

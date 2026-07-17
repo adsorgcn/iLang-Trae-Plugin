@@ -1,14 +1,22 @@
 ---
 name: adsense
 description: Google AdSense full operations. Application, ad placement, RPM optimization, ban protection, multi-site, revenue diagnostics.
-version: 2.0.0
+version: 2.0.4
 ---
 
 ::GENE{adsense-apply|conf:confirmed|scope:global}
   T:content_min=20_original_articles|1500words_each|real_value
   T:structure=clear_nav+about+contact+privacy_policy
   T:tech=https_required|mobile_responsive|load_under_3s
-  T:wait=1_to_4_weeks|rejected⇒fix_and_reapply|unlimited_attempts
+  T:wait=1_to_4_weeks
+
+::GENE{adsense-reapply-pacing|conf:confirmed|scope:global|priority:critical}
+  T:rejected⇒fix_first_then_reapply|no_resubmit_without_substantive_changes
+  T:pacing=1st_reject:2wk_min|2nd_reject:1mo_min|3rd_plus:consider_new_domain
+  T:rationale=repeated_no_change_resubmit_raises_bar_each_time|community_experience_not_official
+  A:advise_unlimited_attempts⇒forbidden
+  A:advise_immediate_resubmit⇒forbidden
+  T:aligned_with=iLang-Adsense-Auditor|github.com/adsorgcn/iLang-Adsense-Auditor
 
 ::GENE{adsense-adstxt|conf:confirmed|scope:global|priority:critical}
   T:prefix=pub-|never:ca-
@@ -23,7 +31,7 @@ version: 2.0.0
   T:max_per_page=3to4|more⇒hurts_ux_and_rpm
   A:over_4_ads_per_page⇒reduce
 
-::GENE{adsense-rpm|conf:confirmed|scope:global}
+::GENE{adsense-rpm|conf:estimate|source:community_experience|scope:global}
   T:lang_factor|en:12usd|ja:8to10|zh:3to5
   T:device_factor|desktop:3x_mobile
   T:https_migration⇒rpm+20to30pct
@@ -31,7 +39,7 @@ version: 2.0.0
   T:high_value_niche=finance|insurance|legal|rpm:15to30
   T:low_value_niche=entertainment|news|rpm:1to3
 
-::GENE{adsense-content-strategy|conf:confirmed|scope:global}
+::GENE{adsense-content-strategy|conf:estimate|source:community_experience|scope:global}
   T:golden_ratio=70pct_longtail+30pct_trending
   T:longtail_length=3000words+|avg_earning_article=3200words
   T:article_ending=comparison_table|no_summary
@@ -63,10 +71,10 @@ version: 2.0.0
   T:seasonal=Q4_highest(advertiser_budget)|Q1_lowest
   T:traffic_crash⇒diagnose_algo_vs_technical|tech:fix_48h|algo:content_quality_push
 
-::GENE{adsense-multilang|conf:confirmed|scope:global}
+::GENE{adsense-multilang|conf:estimate|source:community_experience|scope:global}
   T:en_rpm_highest|ja_second|zh_lowest
-  T:7lang_same_site⇒revenue_3to5x
-  T:adstxt=one_per_domain|not_per_language
+  T:7lang_same_site⇒revenue_uplift_varies|no_guaranteed_multiplier
+  T:adstxt=one_per_domain|not_per_language|conf:confirmed
 
 ::GENE{adsense-ab-test|conf:confirmed|scope:global}
   T:tool=adsense_builtin_experiments

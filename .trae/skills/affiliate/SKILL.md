@@ -1,7 +1,7 @@
 ---
 name: affiliate
 description: Affiliate marketing. Network selection, product picking, conversion optimization.
-version: 2.0.0
+version: 2.0.4
 ---
 
 ::GENE{affiliate|conf:confirmed|scope:global}
