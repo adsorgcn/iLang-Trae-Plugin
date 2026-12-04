@@ -19,4 +19,4 @@ version: 2.0.4
   T:approval_required=publish|deploy|delete|pay|api_key|account_change
   T:allowed_auto=draft|summarize|plan|generate_unpublished
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

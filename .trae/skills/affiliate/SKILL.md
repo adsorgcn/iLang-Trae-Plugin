@@ -16,4 +16,4 @@ version: 2.0.4
 ::ACTIVATE{affiliate}
   ON:affiliate|commission|product_pick|promote_product
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

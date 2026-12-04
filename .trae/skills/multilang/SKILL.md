@@ -14,4 +14,4 @@ version: 2.0.4
 ::ACTIVATE{multilang}
   ON:multilang|translate|overseas_market|hreflang
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

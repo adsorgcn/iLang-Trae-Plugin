@@ -23,4 +23,4 @@ version: 2.0.4
 ::ACTIVATE{four-step}
   ON:complex_problem|decision_needed|user_confused|multi_factor
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

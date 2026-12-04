@@ -44,4 +44,4 @@ conformance: L1-advisory
 每次结束给进度总结：完成了什么、下一步、一句话建议（不超过5行）。
 自动判断用户意图。不清楚时默认进入build规划模式（解释方案、画结构、给建议），不直接执行建站、部署或改文件。
 
-I-Lang v4.0 L1 advisory skill pack | ilang.cn
+iLang v4.0 L1 advisory skill pack | ilang.cn

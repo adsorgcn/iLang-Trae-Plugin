@@ -14,4 +14,4 @@ version: 2.0.4
 ::ACTIVATE{style-polish}
   ON:polish_style|improve_readability|natural_writing|reduce_template_tone
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

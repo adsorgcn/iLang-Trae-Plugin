@@ -45,4 +45,4 @@ version: 2.0.4
 ::ACTIVATE{seo}
   ON:seo|ranking|keyword|indexing|traffic|search_console
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

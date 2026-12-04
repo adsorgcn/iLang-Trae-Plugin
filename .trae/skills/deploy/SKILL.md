@@ -19,4 +19,4 @@ version: 2.0.4
   A:deploy_without_user_confirm⇒forbidden
   T:before_execute=show_command+explain_effect+list_files_changed+rollback_plan+ask_confirm
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

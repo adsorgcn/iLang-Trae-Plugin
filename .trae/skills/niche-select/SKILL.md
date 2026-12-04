@@ -95,4 +95,4 @@ version: 2.0.4
 ::ACTIVATE{niche-select}
   ON:不知道做什么|选方向|niche|赛道|什么站赚钱|做什么网站|选品|找方向
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

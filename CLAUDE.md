@@ -1,6 +1,6 @@
 # 新手AI编程插件（Trae专用，iLang出品） v2.0.4
 
-跨境电商AI编程课专用技能集。I-Lang v4.0 L1 advisory skill pack。
+跨境电商AI编程课专用技能集。iLang v4.0 L1 advisory skill pack。
 
 ## 加载规则
 
@@ -18,4 +18,4 @@ niche-select, deepseek, think, build, seo, multilang, content, style-polish, aff
 
 ## 协议
 
-I-Lang v4.0 L1 advisory | ilang.cn
+iLang v4.0 L1 advisory | ilang.cn

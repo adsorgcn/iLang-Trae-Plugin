@@ -28,4 +28,4 @@ version: 2.0.4
 ::ACTIVATE{research}
   ON:find_niche|competitor|market_research|trend
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

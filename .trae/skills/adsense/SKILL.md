@@ -89,4 +89,4 @@ version: 2.0.4
 ::ACTIVATE{adsense}
   ON:adsense|ad_revenue|rpm|ctr|ad_placement|banned|apply_adsense
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

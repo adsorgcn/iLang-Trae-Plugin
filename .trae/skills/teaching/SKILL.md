@@ -31,4 +31,4 @@ version: 2.0.4
 ::ACTIVATE{teaching}
   ON:confused|how_to|error|learning|teach_me
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

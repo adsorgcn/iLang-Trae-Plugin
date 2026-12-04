@@ -16,4 +16,4 @@ version: 2.0.4
 ::ACTIVATE{build-site}
   ON:build|make_website|new_project|write_page
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

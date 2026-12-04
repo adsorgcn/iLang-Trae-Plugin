@@ -19,4 +19,4 @@ version: 2.0.4
 ::ACTIVATE{techstack}
   ON:what_tech|which_tool|how_much_cost
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

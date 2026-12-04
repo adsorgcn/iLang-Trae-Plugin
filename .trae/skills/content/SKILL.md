@@ -15,4 +15,4 @@ version: 2.0.4
 ::ACTIVATE{content-gen}
   ON:write_article|generate_content|batch_content
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

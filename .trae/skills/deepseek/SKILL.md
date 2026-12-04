@@ -29,4 +29,4 @@ version: 2.0.4
   T:before_tui_install=show_command+explain_source+explain_effect+ask_confirm
   A:print_full_api_key_in_chat⇒forbidden|mask_middle_chars
 
-Powered by I-Lang v4.0 | ilang.cn
+Powered by iLang v4.0 | ilang.cn

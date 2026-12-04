@@ -128,13 +128,13 @@ rm -rf .trae
 <details>
 <summary>展开看技术细节（普通用户不需要看）</summary>
 
-### I-Lang v4.0 兼容等级
+### iLang v4.0 兼容等级
 
-本仓库是 I-Lang v4.0 L1 advisory skill pack。提供规则和技能文本，不提供 L2 runtime enforcement 或 L3 external grader。
+本仓库是 iLang v4.0 L1 advisory skill pack（执行语义层；正典当前为 ilang-spec 5.1.3：https://github.com/ilang-ai/ilang-spec ）。提供规则和技能文本，不提供 L2 runtime enforcement 或 L3 external grader。
 
 ### 协议说明
 
-`::ACTIVATE{}` 是本插件的本地激活元数据，不是 I-Lang v4.0 核心协议声明。
+`::ACTIVATE{}` 是本插件的本地激活元数据，不是 iLang v4.0 核心协议声明。
 
 ### 结构
 
@@ -172,7 +172,7 @@ rm -rf .ilang-tmp
 
 ## 相关项目
 
-- <a href="https://ilang.cn" target="_blank">I-Lang 协议</a>
+- <a href="https://ilang.cn" target="_blank">iLang 协议</a>
 - <a href="https://trae.cn" target="_blank">Trae 下载</a>
 - <a href="https://gitee.com/palmmedia/DeepSeek-TUI-Enhanced" target="_blank">DeepSeek-TUI-Enhanced</a>
 
@@ -182,4 +182,4 @@ MIT · 免费 · 永久
 
 ## 关于
 
-<a href="https://zhangmei.com" target="_blank">掌媒科技</a> · <a href="https://ilang.cn" target="_blank">I-Lang Research</a> · <a href="https://eastsoft.com" target="_blank">Eastsoft Inc.</a>
+<a href="https://zhangmei.com" target="_blank">掌媒科技</a> · <a href="https://ilang.cn" target="_blank">iLang Research</a> · <a href="https://eastsoft.com" target="_blank">Eastsoft Inc.</a>
